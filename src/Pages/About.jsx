@@ -218,7 +218,7 @@ export default function About() {
 
             <img
               src="https://hblimg.mmtcdn.com/content/hubble/img/guwahati/mmt/activities/m_activities_guwahati_kamakhya_temple_l_439_652.jpg"
-              alt="KamakhyaTemple"
+              alt="KamakhyaTemple" loading="lazy"
               className="w-full rounded mb-4"
               
             />

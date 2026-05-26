@@ -1,4 +1,4 @@
-
+import jyotiraditya from '../../assets/jyotiraditya-scindia.webp'
 export const whoIsWhoData = [
     {
       designation: "Hon'ble Governor of Assam",
@@ -56,7 +56,7 @@ export const whoIsWhoData = [
     {
       designation: "Union Minister for Communications ",
       name: "Jyotiraditya Madhavrao Scindia",
-      image: "https://media.licdn.com/dms/image/v2/D4D03AQGVGMeSboRdfA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1663848676819?e=2147483647&v=beta&t=ONo5R5kg1dkYgBT1BzlKJsbWParQqmiLYCAT3lXYrbU",
+      image: jyotiraditya,
       intro:
         "Siddhya Jyoti is associated with public service and social development initiatives.",
       about:[

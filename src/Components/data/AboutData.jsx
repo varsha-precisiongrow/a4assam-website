@@ -591,7 +591,7 @@ const AboutData = {
     },
     {
       heading: "Dhekiakhowa Bornaamghar",
-      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/%E0%A6%A2%E0%A7%87%E0%A6%95%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%96%E0%A7%8B%E0%A7%B1%E0%A6%BE_%E0%A6%AC%E0%A7%B0%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%98%E0%A7%B0.jpg/1200px-%E0%A6%A2%E0%A7%87%E0%A6%95%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%96%E0%A7%8B%E0%A7%B1%E0%A6%BE_%E0%A6%AC%E0%A7%B0%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%98%E0%A7%B0.jpg",
+      image: "https://assam.gov.in/sites/default/files/inline-images/download%20%287%29.jpg",
       text: "Established by Saint Madhavdeva in Jorhat district, Dhekiakhowa Bornaamghar is a prominent Vaishnavite prayer hall. An earthen lamp lit by the saint continues to burn to this day, symbolizing uninterrupted devotion and faith."
     },
     {
