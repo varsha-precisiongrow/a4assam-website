@@ -124,12 +124,12 @@ export default function BetiBachao() {
       {/* Second Section */}
       <section className="bg-gradient-to-b from-orange-50 to-white relative">
 
-        <img src={icon1} data-aos="zoom-in" className="w-14 absolute left-10 z-10 top-10 object-contain hover:scale-110 transition hidden md:block opacity-20 animate-pulse" />
-        <img src={icon2} data-aos="zoom-in" data-aos-delay="100" className="w-40 absolute right-36 top-10 object-contain hover:scale-110 transition hidden md:block opacity-20 animate-pulse" />
-        <img src={icon3} data-aos="zoom-in" data-aos-delay="200" className="w-24 absolute left-10 bottom-10 object-contain hover:scale-110 transition hidden md:block opacity-20 animate-pulse" />
-        <img src={icon4} data-aos="zoom-in" data-aos-delay="300" className="w-14 absolute left-1/8 top-1/2 object-contain hover:scale-110 transition hidden md:block opacity-20 animate-pulse" />
-        <img src={icon5} data-aos="zoom-in" data-aos-delay="400" className="w-28 absolute  opacity-20 animate-pulse right-10 top-1/2 object-contain hover:scale-110 transition hidden md:block" />
-        {/* <img src={icon6} data-aos="zoom-in" data-aos-delay="500" className="w-36 absolute right-64 -bottom-16 object-contain hover:scale-110 transition hidden md:block" /> */}
+        <img src={icon1} alt="icon1" data-aos="zoom-in" className="w-14 absolute left-10 z-10 top-10 object-contain hover:scale-110 transition hidden md:block opacity-20 animate-pulse" />
+        <img src={icon2} alt="icon2" data-aos="zoom-in" data-aos-delay="100" className="w-40 absolute right-36 top-10 object-contain hover:scale-110 transition hidden md:block opacity-20 animate-pulse" />
+        <img src={icon3} alt="icon3" data-aos="zoom-in" data-aos-delay="200" className="w-24 absolute left-10 bottom-10 object-contain hover:scale-110 transition hidden md:block opacity-20 animate-pulse" />
+        <img src={icon4} alt="icon4" data-aos="zoom-in" data-aos-delay="300" className="w-14 absolute left-1/8 top-1/2 object-contain hover:scale-110 transition hidden md:block opacity-20 animate-pulse" />
+        <img src={icon5} alt="icon5" data-aos="zoom-in" data-aos-delay="400" className="w-28 absolute  opacity-20 animate-pulse right-10 top-1/2 object-contain hover:scale-110 transition hidden md:block" />
+    
 
         <div className="max-w-7xl mx-auto">
           <h2 data-aos="fade-down" className="text-2xl font-bold text-center py-6 text-blue-900">

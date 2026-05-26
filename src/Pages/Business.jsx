@@ -32,7 +32,7 @@ export default function Business() {
       <img
         src="https://greenola.casethemes.net/wp-content/uploads/2025/04/home-3-srv-img2.png"
         className="absolute w-52 hidden xl:block"
-        alt="decorative"
+        alt="decorative1"
         data-aos="fade-right"
         data-aos-duration="1200"
         data-aos-once="true"

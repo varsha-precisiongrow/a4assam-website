@@ -112,16 +112,13 @@ const WhyChooseAssam = () => {
           {/* Right Image */}
           <div className="flex justify-center lg:justify-end">
             <div className="relative">
-              <img
-                src={rhino} loading="lazy"
-                alt="rhinocers"
-                className="absolute w-70 h-auto object-cover -bottom-28 transition-transform duration-500 hover:scale-105 z-20"
-                data-aos="fade-left"
-                data-aos-duration="1000"
-              />
+              <img src={rhino} loading="lazy"
+                alt="rhinocersl" className="absolute w-70 h-auto object-cover -bottom-28 transition-transform duration-500 hover:scale-105 z-20"
+                data-aos="fade-left" data-aos-duration="1000" />
+                
               <img
                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgahRdTgD1cgP1fbNjOEQXB3ANcBX3iFX8Bw&s"
-                alt="Why Choose Assam" loading="lazy"
+                alt="Why-Choose-Assam" loading="lazy"
                 className="w-96 lg:w-[500px] h-auto object-cover rounded-tr-[60px] rounded-bl-[60px] border-[5px] border-green-800 overflow-hidden shadow-2xl"
                 data-aos="zoom-in"
                 data-aos-duration="1000"

@@ -36,7 +36,7 @@ function Home() {
         {/* Assam Map Image */}
         <img
           src={assamMap}
-          alt="Assam Map"loading='lazy'
+          alt="Assam Map" loading='lazy'
           className="w-full max-w-xl mx-auto mt-6"
         />
 

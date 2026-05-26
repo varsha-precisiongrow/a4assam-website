@@ -68,7 +68,7 @@ const AboutUs = () => {
       
               <img
                 src={grass4}
-                alt="grass bottom"
+                alt="grass-bottom"
                 className="absolute bottom-0 left-0 w-full object-cover pointer-events-none"
               />
             </section>
@@ -127,7 +127,7 @@ const AboutUs = () => {
 
       <img
         src="https://hblimg.mmtcdn.com/content/hubble/img/guwahati/mmt/activities/m_activities_guwahati_kamakhya_temple_l_439_652.jpg"
-        alt="Kamakhya Temple"
+        alt="Kamakhya-Temple"
         className="w-full rounded mb-4"
       />
 

@@ -283,7 +283,7 @@ const businessMegaMenu = {
                             <div>
                               <img
                                 src={businessMegaMenu.image.src}
-                                alt="Business Assam"
+                                alt="Business-Assam"
                                 className="w-full h-44 object-cover "
                               />
                               <p className="mt-4 text-orange-600 font-bold text-xl">
@@ -330,17 +330,8 @@ const businessMegaMenu = {
 
               {/* RIGHT ICONS */}
               <div className="flex items-center gap-5">
-                {/* <FiSearch className="hidden sm:block cursor-pointer" />
-
-                <div className="relative hidden sm:block">
-                  <HiOutlineShoppingBag />
-                  <span className="absolute -top-2 -right-2 bg-green-600 text-xs w-5 h-5 rounded-full flex items-center justify-center text-white">
-                    1
-                  </span>
-                </div> */}
-
-                <div
-                  className="hidden xl:flex items-center gap-2
+             
+                <div  className="hidden xl:flex items-center gap-2
                             bg-lime-700 px-4 py-2 rounded-full
                             text-white font-bold cursor-pointer
                             transition-all duration-300

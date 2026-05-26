@@ -15,7 +15,7 @@ export default function Footer() {
       <div className="absolute -top-10 -left-10 w-32 h-32 bg-yellow-500 rounded-full opacity-20 animate-pulse "></div>
       <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-orange-300 rounded-full opacity-20 animate-pulse"></div>
       <div className="absolute bottom-40 -right-10 w-32 h-32 bg-blue-400 rounded-full opacity-10 animate-pulse"></div>
-      {/* <img src={nine} alt="shape" loading="lazy" className="absolute bottom-66 left-32 z-50 w-36 h-36 opacity-10 animate-pulse hidden md:block" /> */}
+     
       <img src={six} alt="shape" loading="lazy" className="absolute bottom-10 left-10 z-50 w-36 h-36 opacity-10 animate-pulse hidden md:block" />
       <img src={thirteen} alt="shape1" loading="lazy" className="absolute top-36 right-70 z-50 w-24 h-24 opacity-10 animate-pulse" />
 
@@ -29,11 +29,11 @@ export default function Footer() {
           {/* Social Icons */}
           <div className="flex gap-3">
             {[
-              { icon: <FaFacebookF size={18} />, color: "text-blue-400", link: "/facebook" },
-              { icon: <FaTwitter size={18} />, color: "text-sky-400", link: "/twitter" },
-              { icon: <FaInstagram size={18} />, color: "text-pink-500", link: "/instagram" },
+              { icon: <FaFacebookF size={18} />, color: "text-blue-400", link: "https://www.facebook.com/profile.php?id=61579275965804" },
+              { icon: <FaTwitter size={18} />, color: "text-sky-400", link: "https://x.com/ActEast_vision" },
+              { icon: <FaInstagram size={18} />, color: "text-pink-500", link: "https://www.instagram.com/act.east/" },
               // { icon: <FaPinterestP size={18} />, color: "text-red-600", link: "/pinterest" },
-              { icon: <FaYoutube size={18} />, color: "text-red-500", link: "/youtube" },
+              { icon: <FaYoutube size={18} />, color: "text-red-500", link: "https://www.youtube.com/@ActEast" },
             ].map((item, idx) => (
               <Link
                 key={idx}

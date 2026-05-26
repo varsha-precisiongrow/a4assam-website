@@ -32,7 +32,7 @@ const foods = [
 const FoodSection = () => {
   return (
     <section className=" bg-white">
-          <img  src="	https://greenola.casethemes.net/wp-content/uploads/2025/04/home-3-img1-543x742.webp" className="absolute w-40 lg:w-96 z-10 right-0 hidden lg:block" alt="" loading="lazy" />
+          <img  src="	https://greenola.casethemes.net/wp-content/uploads/2025/04/home-3-img1-543x742.webp" className="absolute w-40 lg:w-96 z-10 right-0 hidden lg:block" alt="greenola" loading="lazy" />
       <div className=" px-6 pb-20 text-center">
         
         {/* Badge */}

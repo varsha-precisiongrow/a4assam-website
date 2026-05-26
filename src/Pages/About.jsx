@@ -41,12 +41,8 @@ export default function About() {
 
 
     <div className="w-full bg-[url('https://greenola.casethemes.net/wp-content/uploads/2025/04/home-3-srv-bg1.webp')] bg-cover bg-center relative">
-      <img
-        src={leaf3}
-        alt="Decorative"
-        className="object-cover absolute bottom-0 right-0 hidden md:block h-70"
-      
-      />
+    
+          <img src={leaf3} alt="Decorative" className="object-cover absolute bottom-0 right-0 hidden md:block h-70" />
 
       {/* HERO SECTION */}
       <section

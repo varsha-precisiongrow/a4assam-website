@@ -84,7 +84,7 @@ export default function TabSection() {
 
    return (
     <section className="relative">
-      <img src={leaf1} alt="leaf1" className="hidden md:block h-52 -top-1 absolute" loading="lazy" />
+      <img src={leaf1} alt="leaf12" className="hidden md:block h-52 -top-1 absolute" loading="lazy" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 ">
 
         {/* Heading */}
@@ -219,7 +219,7 @@ export default function TabSection() {
 
       {/* Leaves */}
       <img src={leaf4} alt="leaf1" className="hidden md:block absolute -bottom-10 right-0" loading="lazy" />
-      <img src={leaf5} alt="leaf1" className="hidden md:block absolute -bottom-10" loading="lazy" />
+      <img src={leaf5} alt="leaf2" className="hidden md:block absolute -bottom-10" loading="lazy" />
     </section>
   );
 }

@@ -40,7 +40,7 @@ const WhatToBuy = () => {
              <link rel="canonical" href="https://a4assam.com/services/what-to-buy" />
           </Helmet>
 
-<section className='relative'>
+     <section className='relative'>
        <img src={leaf1} alt="shape" loading="lazy" className="fixed top-0 left-0 z-50 w-36 h-36 opacity-20 animate-pulse hidden md:block" />
        <img src={leaf1} alt="shape1" loading="lazy" className="fixed top-0 right-0 z-50 w-36 h-36 opacity-20 animate-pulse hidden md:block" />
        <img src={leaf6} alt="shape2" loading="lazy" className="absolute bottom-0 right-0 z-50 w-36 h-36 opacity-20 animate-pulse hidden md:block" />

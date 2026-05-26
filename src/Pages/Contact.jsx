@@ -81,7 +81,7 @@ const Contact = () => {
             <div className="">
               <img
                 src={map}
-                alt="Contact"
+                alt="Contacts"
                 className="w-full h-full object-cover transition-transform duration-500 ease-in-out hover:scale-105"  data-aos="fade-right"/>
             </div>
 

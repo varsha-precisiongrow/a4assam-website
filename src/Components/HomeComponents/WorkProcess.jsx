@@ -49,11 +49,11 @@ export default function ProcessSteps() {
           </h3>
 
             <p className="mb-10 text-gray-600 leading-relaxed text-sm  sm:text-base  md:text-lg  text-center max-w-7xl mx-auto"data-aos="fade-up"
-          data-aos-delay="200">
+              data-aos-delay="200">
               Our work process is deeply connected to Assam’s culture, people, and regional    needs. By understanding local realities and collaborating with communities,
               we deliver practical, inclusive, and sustainable solutions for long-term    development across the state.  </p>
 
-              <div className="absolute bottom-66 left-0 right-0 h-[2px] bg-green-800 w-[70%] mx-auto" />
+        <div className="absolute bottom-66 left-0 right-0 h-[2px] bg-green-800 w-[70%] mx-auto" />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-14">
           
@@ -90,20 +90,9 @@ export default function ProcessSteps() {
                   {/* FULL COLOR FLORAL (HOVER) */}
                   <img 
                     src={step.floral}
-                    alt="floral decoration" loading="lazy"
-                    className="
-                      absolute inset-0
-                      w-full h-full
-                      object-contain
-                      opacity-0
-                      scale-90
-                      group-hover:opacity-100
-                      group-hover:scale-100
-                      transition-all
-                      duration-700
-                      ease-out
-                    "
-                  />
+                    alt="floral-decoration" loading="lazy"
+                    className=" absolute inset-0 w-full h-full  object-contain  opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 transition-all duration-700
+                    ease-out " />
                 </div>
 
                 {/* MAIN IMAGE */}

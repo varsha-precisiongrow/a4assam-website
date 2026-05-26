@@ -158,7 +158,7 @@ export default function HeroSlider() {
         ))}
       </div>
 
-      <img src={grass} alt="grass-bottom" loading="lazy" className="absolute bottom-0 left-0 w-full object-cover pointer-events-none z-50" />
+      <img src={grass} alt="grass-bottoms" loading="lazy" className="absolute bottom-0 left-0 w-full object-cover pointer-events-none z-50" />
     </section>
   );
 }

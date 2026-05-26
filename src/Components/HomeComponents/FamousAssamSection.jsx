@@ -130,8 +130,8 @@ const FamousAssamSection = () => {
             setActive={setActive}
           />
 
-          {/* 🌿 LEAF IMAGE – FIXED BOTTOM RIGHT */}
-          {/* <img src={imgleaf} alt="Leaf Decoration"  className="scale-x-[-1]  hidden md:block absolute bottom-0 right-0 w-40 lg:w-56 opacity-80 pointer-events-none z-10 " /> */}
+      
+       
         </div>
       </div>
     </section>
